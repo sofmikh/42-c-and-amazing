@@ -1,0 +1,20 @@
+# A-Maze-ing configuration file
+# Lines starting with # are comments and are ignored.
+
+# Maze dimensions (number of cells)
+WIDTH=20
+HEIGHT=15
+
+# Entry and exit coordinates (x,y) — 0-indexed from top-left corner
+# Use AUTO for EXIT to always place it at the bottom-right corner
+ENTRY=0,0
+EXIT=AUTO
+
+# Output file where the maze will be written
+OUTPUT_FILE=maze.txt
+
+# Perfect maze: True means exactly one path between entry and exit
+PERFECT=True
+
+# Seed for reproducibility: same seed = same maze (optional)
+SEED=42
